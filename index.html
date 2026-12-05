@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="VIVA Fintech - Seu dinheiro em movimento.">
+
+    <meta name="theme-color" content="#047857">
+
+    <title>VIVA Fintech | Painel Financeiro</title>
+
+    <!-- Tailwind CSS compilado localmente -->
+    <link rel="stylesheet" href="output.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- ESTRUTURA PRINCIPAL -->
+    <div class="min-h-screen flex flex-col md:flex-row w-full">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar w-full md:w-64 md:min-w-64
+                      bg-white border-r border-slate-200
+                      p-4 md:p-6">
+
+            <!-- LOGOTIPO -->
+            <div class="flex items-center gap-3 mb-6 md:mb-10">
+
+                <div class="logo">V</div>
+
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-800">
+                        VIVA<span class="text-emerald-500">.</span>
+                    </h1>
+
+                    <p class="text-xs text-slate-400">
+                        FINTECH
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="flex flex-col gap-2">
+
+                <a href="#inicio" class="menu-item active">
+                    <span>⌂</span>
+                    Visão geral
+                </a>
+
+                <a href="#saldo" class="menu-item">
+                    <span>▣</span>
+                    Minha conta
+                </a>
+
+                <a href="#cartao" class="menu-item">
+                    <span>▤</span>
+                    Meus cartões
+                </a>
+
+                <a href="#transacoes" class="menu-item">
+                    <span>↔</span>
+                    Transações
+                </a>
+
+                <a href="#planejamento" class="menu-item">
+                    <span>◷</span>
+                    Planejamento
+                </a>
+
+            </nav>
+
+            <!-- MENSAGEM INSTITUCIONAL -->
+            <div class="mt-12 bg-emerald-50 rounded-2xl p-4">
+
+                <p class="font-semibold text-emerald-800">
+                    Seu dinheiro, suas escolhas.
+                </p>
+
+                <p class="text-sm text-emerald-700 mt-2">
+                    Organize sua vida financeira com a VIVA.
+                </p>
+
+            </div>
+
+            <!-- RODAPÉ DO MENU -->
+            <div class="mt-8 text-sm text-slate-400">
+                © 2026 VIVA Fintech
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main id="inicio"
+              class="flex-1 min-w-0 w-full p-4 sm:p-6 md:p-10">
+
+            <!-- CABEÇALHO -->
+            <header class="flex flex-col sm:flex-row
+                           sm:items-center sm:justify-between
+                           gap-4 mb-10">
+
+                <div>
+
+                    <p class="text-sm text-slate-500">
+                        Bem-vindo à sua conta
+                    </p>
+
+                    <h2 class="text-3xl font-bold text-slate-800">
+                        Olá, Lídia!
+                    </h2>
+
+                    <p class="text-slate-400 text-sm mt-1">
+                        Aqui está seu resumo financeiro.
+                    </p>
+
+                </div>
+
+                <!-- PERFIL -->
+                <div class="flex items-center gap-3">
+
+                    <div class="text-right">
+
+                        <p class="font-semibold text-slate-700">
+                            Minha conta
+                        </p>
+
+                        <p class="text-xs text-slate-400">
+                            Conta digital VIVA
+                        </p>
+
+                    </div>
+
+                    <div class="avatar">L</div>
+
+                </div>
+
+            </header>
+
+
+            <!-- SALDO E RESUMO FINANCEIRO -->
+            <section id="saldo"
+                     class="grid grid-cols-1 lg:grid-cols-3
+                            gap-5 mb-8">
+
+                <!-- SALDO DISPONÍVEL -->
+                <div class="balance-card lg:col-span-2
+                            rounded-3xl p-6 sm:p-7 text-white">
+
+                    <p class="text-emerald-100 text-sm">
+                        Saldo disponível
+                    </p>
+
+                    <h3 class="text-3xl sm:text-4xl font-bold mt-3 break-words">
+                        R$ 8.450,90
+                    </h3>
+
+                    <p class="text-emerald-100 text-sm mt-4">
+                        Seu dinheiro está pronto para movimentar.
+                    </p>
+
+                    <!-- AÇÕES -->
+                    <div class="flex flex-wrap gap-3 mt-7">
+
+                        <a href="#transacoes" class="action-button">
+                            + Nova movimentação
+                        </a>
+
+                        <a href="#cartao" class="secondary-button">
+                            Meus cartões
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RECEITAS E DESPESAS -->
+                <div class="bg-white rounded-3xl p-6
+                            border border-slate-100 shadow-sm">
+
+                    <div class="flex justify-between items-center">
+
+                        <p class="text-slate-500 text-sm">
+                            Receitas do mês
+                        </p>
+
+                        <span class="text-emerald-500 text-xl">
+                            ↗
+                        </span>
+
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-4">
+                        R$ 5.800,00
+                    </h3>
+
+                    <p class="text-emerald-600 text-sm mt-3">
+                        ● Entradas financeiras
+                    </p>
+
+                    <div class="mt-6 border-t border-slate-100 pt-4">
+
+                        <p class="text-slate-500 text-sm">
+                            Despesas do mês
+                        </p>
+
+                        <h3 class="text-2xl font-bold mt-2">
+                            R$ 2.350,00
+                        </h3>
+
+                        <p class="text-rose-500 text-sm mt-2">
+                            ● Saídas financeiras
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CARTÃO E PLANEJAMENTO -->
+            <section class="grid grid-cols-1 lg:grid-cols-2
+                            gap-5 mb-8">
+
+                <!-- CARTÃO VIVA -->
+                <div id="cartao"
+                     class="bg-white rounded-3xl p-6
+                            shadow-sm border border-slate-100">
+
+                    <div class="flex justify-between
+                                items-center mb-5">
+
+                        <h3 class="font-bold text-lg">
+                            Meu cartão VIVA
+                        </h3>
+
+                        <span class="text-xs text-emerald-600 font-semibold">
+                            ATIVO
+                        </span>
+
+                    </div>
+
+                    <!-- VISUAL DO CARTÃO -->
+                    <div class="bank-card p-5 sm:p-6
+                                rounded-2xl text-white">
+
+                        <div class="flex justify-between items-center">
+
+                            <span class="font-bold text-xl">
+                                VIVA.
+                            </span>
+
+                            <span class="text-sm">
+                                DEBIT
+                            </span>
+
+                        </div>
+
+                        <div class="mt-10 text-lg tracking-widest">
+                            •••• •••• •••• 4829
+                        </div>
+
+                        <div class="flex justify-between mt-6 text-sm gap-3">
+
+                            <div>
+                                <p class="text-emerald-100 text-xs">
+                                    TITULAR
+                                </p>
+
+                                <p>LIDIA</p>
+                            </div>
+
+                            <div>
+                                <p class="text-emerald-100 text-xs">
+                                    VALIDADE
+                                </p>
+
+                                <p>12/29</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <p class="text-sm text-slate-400 mt-4">
+                        Controle seu cartão de forma simples e segura.
+                    </p>
+
+                </div>
+
+
+                <!-- PLANEJAMENTO FINANCEIRO -->
+                <div id="planejamento"
+                     class="bg-white rounded-3xl p-6
+                            shadow-sm border border-slate-100">
+
+                    <h3 class="font-bold text-lg mb-5">
+                        Planejamento financeiro
+                    </h3>
+
+                    <div class="flex justify-between
+                                text-sm mb-3 gap-2">
+
+                        <span class="text-slate-500">
+                            Meta de economia
+                        </span>
+
+                        <strong>
+                            R$ 3.000,00
+                        </strong>
+
+                    </div>
+
+                    <!-- BARRA DE PROGRESSO -->
+                    <div class="w-full bg-slate-100
+                                rounded-full h-3 overflow-hidden">
+
+                        <div class="progress-bar h-3 rounded-full"
+                             style="width: 70%">
+                        </div>
+
+                    </div>
+
+                    <p class="text-sm text-emerald-600 mt-3">
+                        Você já alcançou 70% da sua meta!
+                    </p>
+
+                    <!-- VALOR ECONOMIZADO -->
+                    <div class="mt-8 bg-slate-50
+                                rounded-2xl p-4">
+
+                        <p class="text-sm text-slate-500">
+                            Valor economizado
+                        </p>
+
+                        <h3 class="text-2xl font-bold mt-1">
+                            R$ 2.100,00
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ÚLTIMAS TRANSAÇÕES -->
+            <section id="transacoes"
+                     class="bg-white rounded-3xl p-5 sm:p-6
+                            shadow-sm border border-slate-100">
+
+                <!-- TÍTULO -->
+                <div class="flex flex-col sm:flex-row
+                            sm:justify-between sm:items-center
+                            gap-3 mb-6">
+
+                    <div>
+
+                        <h3 class="text-xl font-bold">
+                            Últimas transações
+                        </h3>
+
+                        <p class="text-sm text-slate-400 mt-1">
+                            Acompanhe suas movimentações.
+                        </p>
+
+                    </div>
+
+                    <span class="text-emerald-600 text-sm font-semibold">
+                        Histórico
+                    </span>
+
+                </div>
+
+
+                <!-- LISTA DE TRANSAÇÕES -->
+                <div class="space-y-5">
+
+
+                    <!-- SALÁRIO -->
+                    <div class="transaction">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="transaction-icon
+                                        bg-emerald-50 text-emerald-600">
+                                ↓
+                            </div>
+
+                            <div>
+                                <p class="font-semibold">
+                                    Salário
+                                </p>
+
+                                <p class="text-xs text-slate-400">
+                                    05/12/2026 · Transferência recebida
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <p class="font-bold text-emerald-600
+                                  text-sm sm:text-base">
+                            + R$ 4.500,00
+                        </p>
+
+                    </div>
+
+
+                    <!-- SUPERMERCADO -->
+                    <div class="transaction">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="transaction-icon
+                                        bg-rose-50 text-rose-500">
+                                ↑
+                            </div>
+
+                            <div>
+                                <p class="font-semibold">
+                                    Supermercado
+                                </p>
+
+                                <p class="text-xs text-slate-400">
+                                    04/12/2026 · Compra no débito
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <p class="font-bold text-slate-700
+                                  text-sm sm:text-base">
+                            - R$ 350,00
+                        </p>
+
+                    </div>
+
+
+                    <!-- PIX RECEBIDO -->
+                    <div class="transaction">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="transaction-icon
+                                        bg-emerald-50 text-emerald-600">
+                                ↓
+                            </div>
+
+                            <div>
+                                <p class="font-semibold">
+                                    Transferência recebida
+                                </p>
+
+                                <p class="text-xs text-slate-400">
+                                    03/12/2026 · PIX
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <p class="font-bold text-emerald-600
+                                  text-sm sm:text-base">
+                            + R$ 800,00
+                        </p>
+
+                    </div>
+
+
+                    <!-- CONTA DE ENERGIA -->
+                    <div class="transaction">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="transaction-icon
+                                        bg-rose-50 text-rose-500">
+                                ↑
+                            </div>
+
+                            <div>
+                                <p class="font-semibold">
+                                    Conta de energia
+                                </p>
+
+                                <p class="text-xs text-slate-400">
+                                    02/12/2026 · Pagamento
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <p class="font-bold text-slate-700
+                                  text-sm sm:text-base">
+                            - R$ 180,00
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RODAPÉ -->
+            <footer class="text-center text-xs
+                           text-slate-400 mt-10">
+
+                VIVA Fintech © 2026 |
+                Tecnologia para transformar
+                sua relação com o dinheiro.
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
